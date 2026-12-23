@@ -1,0 +1,7 @@
+test_id,app_url,email,password,expected_result
+TC01,http://127.0.0.1:5173,,,ProConnect
+TC04,http://127.0.0.1:5173,aarav@proconnect.local,Test@1234,Home Feed
+TC05,http://127.0.0.1:5173,aarav@proconnect.local,WrongPass@999,Invalid email or password.
+TC06,http://127.0.0.1:5173,aarav@proconnect.local,Test@1234,Sign in
+TC31,http://127.0.0.1:5173,admin@proconnect.local,Admin@123,Admin Dashboard
+TC35,http://127.0.0.1:5173,unknown@proconnect.local,BadPass@123,Invalid email or password.

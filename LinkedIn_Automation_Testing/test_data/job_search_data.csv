@@ -1,0 +1,4 @@
+test_id,jobs_url,job_title,location,filter_option,expected_result
+TC07,https://www.linkedin.com/jobs/search,Python Developer,Bengaluru,,Results should appear
+TC08,https://www.linkedin.com/jobs/search,Data Analyst,Bengaluru,,Results should appear
+TC09,https://www.linkedin.com/jobs/search,Software Engineer,India,Past week,Results should appear

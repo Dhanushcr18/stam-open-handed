@@ -1,0 +1,339 @@
+{
+  "generated_at": "2026-12-10 23:01:52",
+  "total_duration": 256.553,
+  "tests": [
+    {
+      "test_id": "TC31",
+      "scenario": "Admin login",
+      "status": "PASS",
+      "expected_result": "Admin Dashboard",
+      "actual_result": "Admin logged in; total users=5",
+      "duration": 2.295,
+      "screenshot": "screenshots/TC31_PASS_20261210_225739.png"
+    },
+    {
+      "test_id": "TC32",
+      "scenario": "View users",
+      "status": "PASS",
+      "expected_result": "Registered users table visible",
+      "actual_result": "Admin users table displays seeded and newly registered users",
+      "duration": 2.119,
+      "screenshot": "screenshots/TC32_PASS_20261210_225747.png"
+    },
+    {
+      "test_id": "TC33",
+      "scenario": "View job listings",
+      "status": "PASS",
+      "expected_result": "Job listings visible in admin",
+      "actual_result": "Admin job listings table displays active jobs",
+      "duration": 2.671,
+      "screenshot": "screenshots/TC33_PASS_20261210_225755.png"
+    },
+    {
+      "test_id": "TC01",
+      "scenario": "Open website",
+      "status": "PASS",
+      "expected_result": "ProConnect",
+      "actual_result": "Loaded 'ProConnect \u2013 Professional Networking Platform' at http://127.0.0.1:5173/",
+      "duration": 0.735,
+      "screenshot": "screenshots/TC01_PASS_20261210_225759.png"
+    },
+    {
+      "test_id": "TC02",
+      "scenario": "Register a new user",
+      "status": "PASS",
+      "expected_result": "User registered and redirected to feed",
+      "actual_result": "Registered 'ananya_test_1796923683@proconnect.local' and redirected to http://127.0.0.1:5173/feed",
+      "duration": 2.283,
+      "screenshot": "screenshots/TC02_PASS_20261210_225805.png"
+    },
+    {
+      "test_id": "TC03",
+      "scenario": "Register with invalid email",
+      "status": "PASS",
+      "expected_result": "Please enter a valid email address.",
+      "actual_result": "Validation error shown: 'Please enter a valid email address.'",
+      "duration": 1.79,
+      "screenshot": "screenshots/TC03_PASS_20261210_225812.png"
+    },
+    {
+      "test_id": "TC04",
+      "scenario": "Login with valid credentials",
+      "status": "PASS",
+      "expected_result": "Home Feed",
+      "actual_result": "Authenticated 'aarav@proconnect.local' at http://127.0.0.1:5173/feed",
+      "duration": 2.449,
+      "screenshot": "screenshots/TC04_PASS_20261210_225818.png"
+    },
+    {
+      "test_id": "TC05",
+      "scenario": "Login with invalid credentials",
+      "status": "PASS",
+      "expected_result": "Invalid email or password.",
+      "actual_result": "Error displayed: 'Invalid email or password.'",
+      "duration": 1.502,
+      "screenshot": "screenshots/TC05_PASS_20261210_225823.png"
+    },
+    {
+      "test_id": "TC06",
+      "scenario": "Logout successfully",
+      "status": "PASS",
+      "expected_result": "Sign in",
+      "actual_result": "Logged out cleanly; redirected to http://127.0.0.1:5173/login",
+      "duration": 0.184,
+      "screenshot": "screenshots/TC06_PASS_20261210_225830.png"
+    },
+    {
+      "test_id": "TC34",
+      "scenario": "Submit empty registration form",
+      "status": "PASS",
+      "expected_result": "Full name, email, and password are required.",
+      "actual_result": "Empty form rejected: 'Full name, email, and password are required.'",
+      "duration": 1.684,
+      "screenshot": "screenshots/TC34_PASS_20261210_225835.png"
+    },
+    {
+      "test_id": "TC35",
+      "scenario": "Submit invalid login",
+      "status": "PASS",
+      "expected_result": "Invalid email or password.",
+      "actual_result": "Invalid login rejected: 'Invalid email or password.'",
+      "duration": 1.591,
+      "screenshot": "screenshots/TC35_PASS_20261210_225841.png"
+    },
+    {
+      "test_id": "TC11",
+      "scenario": "Create a post",
+      "status": "PASS",
+      "expected_result": "Post appears in feed",
+      "actual_result": "Created post #4",
+      "duration": 1.065,
+      "screenshot": "screenshots/TC11_PASS_20261210_225848.png"
+    },
+    {
+      "test_id": "TC12",
+      "scenario": "Verify post appears in feed",
+      "status": "PASS",
+      "expected_result": "Post content visible",
+      "actual_result": "Post #4 persisted and visible in feed after reload",
+      "duration": 0.816,
+      "screenshot": "screenshots/TC12_PASS_20261210_225854.png"
+    },
+    {
+      "test_id": "TC13",
+      "scenario": "Like a post",
+      "status": "PASS",
+      "expected_result": "Like (1)",
+      "actual_result": "Like button updated to 'Like (1)'",
+      "duration": 0.592,
+      "screenshot": "screenshots/TC13_PASS_20261210_225901.png"
+    },
+    {
+      "test_id": "TC14",
+      "scenario": "Add a comment",
+      "status": "PASS",
+      "expected_result": "Great automated test post!",
+      "actual_result": "Comment 'Great automated test post!' added to post #4",
+      "duration": 0.675,
+      "screenshot": "screenshots/TC14_PASS_20261210_225907.png"
+    },
+    {
+      "test_id": "TC15",
+      "scenario": "Delete own post",
+      "status": "PASS",
+      "expected_result": "Post removed from feed",
+      "actual_result": "Deleted post #5 and verified removal",
+      "duration": 2.334,
+      "screenshot": "screenshots/TC15_PASS_20261210_225916.png"
+    },
+    {
+      "test_id": "TC20",
+      "scenario": "Open jobs page",
+      "status": "PASS",
+      "expected_result": "Jobs Board",
+      "actual_result": "Jobs Board loaded with 4 listings",
+      "duration": 0.238,
+      "screenshot": "screenshots/TC20_PASS_20261210_225921.png"
+    },
+    {
+      "test_id": "TC21",
+      "scenario": "Search jobs by title",
+      "status": "PASS",
+      "expected_result": "Python Developer",
+      "actual_result": "Found 1 job(s) matching 'Python Developer'",
+      "duration": 0.718,
+      "screenshot": "screenshots/TC21_PASS_20261210_225928.png"
+    },
+    {
+      "test_id": "TC22",
+      "scenario": "Search jobs by location",
+      "status": "PASS",
+      "expected_result": "Bengaluru",
+      "actual_result": "Found 2 job(s) in 'Bengaluru'",
+      "duration": 1.304,
+      "screenshot": "screenshots/TC22_PASS_20261210_225935.png"
+    },
+    {
+      "test_id": "TC23",
+      "scenario": "Open job details",
+      "status": "PASS",
+      "expected_result": "About the Job",
+      "actual_result": "Opened job details for 'Python Developer'",
+      "duration": 1.413,
+      "screenshot": "screenshots/TC23_PASS_20261210_225945.png"
+    },
+    {
+      "test_id": "TC24",
+      "scenario": "Apply for a job",
+      "status": "PASS",
+      "expected_result": "Applied",
+      "actual_result": "Applied for job successfully; button shows 'Applied'",
+      "duration": 1.656,
+      "screenshot": "screenshots/TC24_PASS_20261210_225952.png"
+    },
+    {
+      "test_id": "TC25",
+      "scenario": "Verify job application status",
+      "status": "PASS",
+      "expected_result": "Application Status: Applied",
+      "actual_result": "Verified 'Application Status: Applied'",
+      "duration": 1.376,
+      "screenshot": "screenshots/TC25_PASS_20261210_225959.png"
+    },
+    {
+      "test_id": "TC37",
+      "scenario": "Apply for an already-applied job",
+      "status": "PASS",
+      "expected_result": "You have already applied for this job.",
+      "actual_result": "Duplicate application blocked: 'You have already applied for this job.'",
+      "duration": 2.23,
+      "screenshot": "screenshots/TC37_PASS_20261210_230008.png"
+    },
+    {
+      "test_id": "TC26",
+      "scenario": "Open messaging page",
+      "status": "PASS",
+      "expected_result": "Messaging",
+      "actual_result": "Messaging page loaded with conversation list",
+      "duration": 0.215,
+      "screenshot": "screenshots/TC26_PASS_20261210_230015.png"
+    },
+    {
+      "test_id": "TC27",
+      "scenario": "Send a message",
+      "status": "PASS",
+      "expected_result": "Hello Priya! Sent via ProConnect Selenium automation.",
+      "actual_result": "Sent message to Priya Nair",
+      "duration": 1.542,
+      "screenshot": "screenshots/TC27_PASS_20261210_230023.png"
+    },
+    {
+      "test_id": "TC28",
+      "scenario": "Verify sent message",
+      "status": "PASS",
+      "expected_result": "Hello Priya! Sent via ProConnect Selenium automation.",
+      "actual_result": "Verified persisted message in conversation with Priya Nair",
+      "duration": 0.45,
+      "screenshot": "screenshots/TC28_PASS_20261210_230029.png"
+    },
+    {
+      "test_id": "TC16",
+      "scenario": "Search for users",
+      "status": "PASS",
+      "expected_result": "Priya Nair",
+      "actual_result": "Found user 'Priya Nair' (ID 3)",
+      "duration": 0.781,
+      "screenshot": "screenshots/TC16_PASS_20261210_230036.png"
+    },
+    {
+      "test_id": "TC17",
+      "scenario": "Send connection request",
+      "status": "PASS",
+      "expected_result": "Pending Request",
+      "actual_result": "Connection status for Sneha Kulkarni: 'Pending Request'",
+      "duration": 1.228,
+      "screenshot": "screenshots/TC17_PASS_20261210_230043.png"
+    },
+    {
+      "test_id": "TC18",
+      "scenario": "Accept connection request",
+      "status": "PASS",
+      "expected_result": "Connected",
+      "actual_result": "Accepted request; status is 'Connected'",
+      "duration": 1.073,
+      "screenshot": "screenshots/TC18_PASS_20261210_230049.png"
+    },
+    {
+      "test_id": "TC19",
+      "scenario": "Verify connection status",
+      "status": "PASS",
+      "expected_result": "Connected",
+      "actual_result": "Verified persisted connection status 'Connected' for Rohan Verma",
+      "duration": 0.286,
+      "screenshot": "screenshots/TC19_PASS_20261210_230055.png"
+    },
+    {
+      "test_id": "TC29",
+      "scenario": "Open notifications",
+      "status": "PASS",
+      "expected_result": "Notifications list displayed",
+      "actual_result": "Notifications page loaded with notification items",
+      "duration": 0.27,
+      "screenshot": "screenshots/TC29_PASS_20261210_230101.png"
+    },
+    {
+      "test_id": "TC30",
+      "scenario": "Verify notification generated after a connection request",
+      "status": "PASS",
+      "expected_result": "sent you a connection request",
+      "actual_result": "Verified connection request notification for sneha@proconnect.local",
+      "duration": 1.893,
+      "screenshot": "screenshots/TC30_PASS_20261210_230107.png"
+    },
+    {
+      "test_id": "TC07",
+      "scenario": "Open user profile",
+      "status": "PASS",
+      "expected_result": "Aarav Sharma",
+      "actual_result": "Opened profile for 'Aarav Sharma'",
+      "duration": 0.854,
+      "screenshot": "screenshots/TC07_PASS_20261210_230115.png"
+    },
+    {
+      "test_id": "TC08",
+      "scenario": "Edit profile headline",
+      "status": "PASS",
+      "expected_result": "Lead Python & Selenium Architect",
+      "actual_result": "Headline updated to 'Lead Python & Selenium Architect'",
+      "duration": 1.433,
+      "screenshot": "screenshots/TC08_PASS_20261210_230125.png"
+    },
+    {
+      "test_id": "TC09",
+      "scenario": "Update user skills",
+      "status": "PASS",
+      "expected_result": "Pytest",
+      "actual_result": "Skill 'Pytest' visible in skills list",
+      "duration": 1.646,
+      "screenshot": "screenshots/TC09_PASS_20261210_230132.png"
+    },
+    {
+      "test_id": "TC10",
+      "scenario": "Verify updated profile information",
+      "status": "PASS",
+      "expected_result": "Profile updated",
+      "actual_result": "Persisted headline and skills verified after page reload",
+      "duration": 1.451,
+      "screenshot": "screenshots/TC10_PASS_20261210_230140.png"
+    },
+    {
+      "test_id": "TC36",
+      "scenario": "Attempt unauthorized profile editing",
+      "status": "PASS",
+      "expected_result": "Edit Profile button hidden for other user",
+      "actual_result": "Edit Profile button is hidden on another user's profile",
+      "duration": 4.069,
+      "screenshot": "screenshots/TC36_PASS_20261210_230149.png"
+    }
+  ]
+}

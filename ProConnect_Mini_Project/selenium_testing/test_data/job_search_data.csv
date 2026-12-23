@@ -1,0 +1,8 @@
+test_id,job_title,location,expected_result
+TC20,,,Jobs Board
+TC21,Python Developer,,Python Developer
+TC22,,Bengaluru,Bengaluru
+TC23,Python Developer,,About the Job
+TC24,Python Developer,,Applied
+TC25,Python Developer,,Application Status: Applied
+TC37,Python Developer,,You have already applied for this job.

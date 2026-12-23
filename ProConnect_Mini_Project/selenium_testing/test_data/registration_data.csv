@@ -1,0 +1,4 @@
+test_id,app_url,full_name,email,password,confirm_password,headline,expected_result
+TC02,http://127.0.0.1:5173,Ananya Rao,ananya_test_{ts}@proconnect.local,Test@1234,Test@1234,Full Stack Engineer,User registered and redirected to feed
+TC03,http://127.0.0.1:5173,Invalid Email User,not-an-email,Test@1234,Test@1234,Engineer,Please enter a valid email address.
+TC34,http://127.0.0.1:5173,,,,,,"Full name, email, and password are required."

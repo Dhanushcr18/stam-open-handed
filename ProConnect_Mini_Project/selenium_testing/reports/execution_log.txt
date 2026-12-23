@@ -1,0 +1,370 @@
+2026-12-10 22:32:56 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:33:13 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC31_PASS_20261210_223312.png
+2026-12-10 22:33:22 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:33:27 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC32_PASS_20261210_223326.png
+2026-12-10 22:33:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:34:07 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC33_PASS_20261210_223407.png
+2026-12-10 22:34:22 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:34:24 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC01_PASS_20261210_223424.png
+2026-12-10 22:34:37 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:34:40 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc02_register_new_user_FAIL_20261210_223440.png
+2026-12-10 22:34:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:34:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc03_register_invalid_email_FAIL_20261210_223447.png
+2026-12-10 22:34:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:34:56 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC04_PASS_20261210_223456.png
+2026-12-10 22:35:00 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:35:03 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC05_PASS_20261210_223503.png
+2026-12-10 22:35:07 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:35:11 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC06_PASS_20261210_223511.png
+2026-12-10 22:35:13 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:35:16 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc34_submit_empty_registration_form_FAIL_20261210_223515.png
+2026-12-10 22:35:18 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:35:34 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC35_PASS_20261210_223534.png
+2026-12-10 22:35:48 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:35:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC11_FAIL_20261210_223555.png
+2026-12-10 22:36:01 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:36:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC12_PASS_20261210_223605.png
+2026-12-10 22:36:15 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:36:20 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC13_PASS_20261210_223620.png
+2026-12-10 22:36:28 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:36:34 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC14_PASS_20261210_223634.png
+2026-12-10 22:36:37 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:36:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC15_PASS_20261210_223647.png
+2026-12-10 22:36:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:36:56 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC20_PASS_20261210_223656.png
+2026-12-10 22:37:01 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:06 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC21_PASS_20261210_223706.png
+2026-12-10 22:37:11 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC22_PASS_20261210_223717.png
+2026-12-10 22:37:25 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC23_PASS_20261210_223730.png
+2026-12-10 22:37:33 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:37 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC24_FAIL_20261210_223737.png
+2026-12-10 22:37:41 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC25_PASS_20261210_223746.png
+2026-12-10 22:37:49 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:37:54 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC37_PASS_20261210_223754.png
+2026-12-10 22:37:59 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:03 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC26_PASS_20261210_223803.png
+2026-12-10 22:38:08 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:17 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC27_PASS_20261210_223816.png
+2026-12-10 22:38:20 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:26 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC28_PASS_20261210_223826.png
+2026-12-10 22:38:29 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC16_PASS_20261210_223836.png
+2026-12-10 22:38:40 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:44 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC17_PASS_20261210_223844.png
+2026-12-10 22:38:47 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:51 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC18_PASS_20261210_223851.png
+2026-12-10 22:38:54 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:38:59 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC19_PASS_20261210_223858.png
+2026-12-10 22:39:02 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC29_PASS_20261210_223905.png
+2026-12-10 22:39:08 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:12 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC30_PASS_20261210_223912.png
+2026-12-10 22:39:15 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:20 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC07_PASS_20261210_223920.png
+2026-12-10 22:39:23 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC08_PASS_20261210_223930.png
+2026-12-10 22:39:34 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:39 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC09_PASS_20261210_223939.png
+2026-12-10 22:39:50 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:39:59 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC10_PASS_20261210_223959.png
+2026-12-10 22:40:02 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:40:11 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC36_PASS_20261210_224010.png
+2026-12-10 22:41:06 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:12 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC31_PASS_20261210_224111.png
+2026-12-10 22:41:18 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:24 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC32_PASS_20261210_224123.png
+2026-12-10 22:41:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC33_PASS_20261210_224130.png
+2026-12-10 22:41:33 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC01_PASS_20261210_224136.png
+2026-12-10 22:41:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:42 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc02_register_new_user_FAIL_20261210_224142.png
+2026-12-10 22:41:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:41:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc03_register_invalid_email_FAIL_20261210_224146.png
+2026-12-10 22:41:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC04_PASS_20261210_224201.png
+2026-12-10 22:42:05 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC05_PASS_20261210_224218.png
+2026-12-10 22:42:21 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:26 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC06_PASS_20261210_224226.png
+2026-12-10 22:42:32 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:34 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\test_tc34_submit_empty_registration_form_FAIL_20261210_224233.png
+2026-12-10 22:42:37 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:41 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC35_PASS_20261210_224241.png
+2026-12-10 22:42:48 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:42:56 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC11_PASS_20261210_224256.png
+2026-12-10 22:42:59 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC12_PASS_20261210_224305.png
+2026-12-10 22:43:08 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:13 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC13_PASS_20261210_224313.png
+2026-12-10 22:43:16 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:20 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC14_PASS_20261210_224320.png
+2026-12-10 22:43:23 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC15_PASS_20261210_224329.png
+2026-12-10 22:43:34 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:42 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC20_PASS_20261210_224341.png
+2026-12-10 22:43:48 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:43:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC21_PASS_20261210_224354.png
+2026-12-10 22:43:57 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC22_PASS_20261210_224405.png
+2026-12-10 22:44:08 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:15 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC23_PASS_20261210_224414.png
+2026-12-10 22:44:17 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:24 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC24_PASS_20261210_224424.png
+2026-12-10 22:44:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:34 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC25_PASS_20261210_224434.png
+2026-12-10 22:44:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:45 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC37_PASS_20261210_224445.png
+2026-12-10 22:44:47 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:44:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC26_PASS_20261210_224455.png
+2026-12-10 22:44:58 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC27_PASS_20261210_224502.png
+2026-12-10 22:45:05 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:09 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC28_PASS_20261210_224509.png
+2026-12-10 22:45:12 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:16 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC16_PASS_20261210_224516.png
+2026-12-10 22:45:18 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:22 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC17_PASS_20261210_224522.png
+2026-12-10 22:45:25 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:29 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC18_PASS_20261210_224529.png
+2026-12-10 22:45:32 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC19_PASS_20261210_224536.png
+2026-12-10 22:45:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:42 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC29_PASS_20261210_224542.png
+2026-12-10 22:45:44 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC30_PASS_20261210_224547.png
+2026-12-10 22:45:49 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:45:53 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC07_PASS_20261210_224553.png
+2026-12-10 22:45:56 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:46:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC08_PASS_20261210_224601.png
+2026-12-10 22:46:05 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:46:10 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC09_PASS_20261210_224610.png
+2026-12-10 22:46:13 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:46:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC10_PASS_20261210_224618.png
+2026-12-10 22:46:22 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:46:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC36_PASS_20261210_224629.png
+2026-12-10 22:47:11 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:47:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC31_PASS_20261210_224717.png
+2026-12-10 22:47:21 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:47:25 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC32_PASS_20261210_224725.png
+2026-12-10 22:47:40 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:47:44 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC33_PASS_20261210_224743.png
+2026-12-10 22:47:46 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:47:49 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC01_PASS_20261210_224748.png
+2026-12-10 22:47:51 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:47:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC02_PASS_20261210_224755.png
+2026-12-10 22:47:58 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:01 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC03_PASS_20261210_224801.png
+2026-12-10 22:48:04 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:07 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC04_PASS_20261210_224807.png
+2026-12-10 22:48:09 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:12 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC05_PASS_20261210_224812.png
+2026-12-10 22:48:15 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:28 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC06_PASS_20261210_224828.png
+2026-12-10 22:48:30 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:33 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC34_PASS_20261210_224833.png
+2026-12-10 22:48:36 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:39 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC35_PASS_20261210_224838.png
+2026-12-10 22:48:41 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:45 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC11_PASS_20261210_224845.png
+2026-12-10 22:48:48 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:52 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC12_PASS_20261210_224851.png
+2026-12-10 22:48:54 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:48:59 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC13_FAIL_20261210_224859.png
+2026-12-10 22:49:01 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:06 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC14_PASS_20261210_224906.png
+2026-12-10 22:49:08 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:14 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC15_PASS_20261210_224914.png
+2026-12-10 22:49:16 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:20 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC20_PASS_20261210_224920.png
+2026-12-10 22:49:25 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:29 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC21_PASS_20261210_224929.png
+2026-12-10 22:49:34 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:41 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC22_PASS_20261210_224940.png
+2026-12-10 22:49:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:49:57 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC23_PASS_20261210_224957.png
+2026-12-10 22:50:00 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:09 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC24_PASS_20261210_225009.png
+2026-12-10 22:50:12 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:17 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC25_PASS_20261210_225016.png
+2026-12-10 22:50:19 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:24 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC37_PASS_20261210_225024.png
+2026-12-10 22:50:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC26_PASS_20261210_225030.png
+2026-12-10 22:50:32 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC27_PASS_20261210_225036.png
+2026-12-10 22:50:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:43 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC28_PASS_20261210_225043.png
+2026-12-10 22:50:44 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC16_PASS_20261210_225047.png
+2026-12-10 22:50:50 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:50:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC17_PASS_20261210_225055.png
+2026-12-10 22:50:57 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC18_PASS_20261210_225101.png
+2026-12-10 22:51:04 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:08 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC19_PASS_20261210_225108.png
+2026-12-10 22:51:10 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:14 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC29_PASS_20261210_225114.png
+2026-12-10 22:51:16 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:19 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC30_PASS_20261210_225119.png
+2026-12-10 22:51:22 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:26 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC07_PASS_20261210_225126.png
+2026-12-10 22:51:30 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:35 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC08_PASS_20261210_225135.png
+2026-12-10 22:51:38 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:42 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC09_FAIL_20261210_225142.png
+2026-12-10 22:51:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:51:49 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC10_PASS_20261210_225149.png
+2026-12-10 22:51:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:52:00 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC36_PASS_20261210_225200.png
+2026-12-10 22:52:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:52:49 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC31_PASS_20261210_225249.png
+2026-12-10 22:52:51 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:52:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC32_PASS_20261210_225255.png
+2026-12-10 22:52:59 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC33_PASS_20261210_225302.png
+2026-12-10 22:53:05 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:07 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC01_PASS_20261210_225306.png
+2026-12-10 22:53:13 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:17 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC02_PASS_20261210_225317.png
+2026-12-10 22:53:24 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:26 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC03_PASS_20261210_225326.png
+2026-12-10 22:53:29 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:32 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC04_PASS_20261210_225332.png
+2026-12-10 22:53:35 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:39 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC05_PASS_20261210_225339.png
+2026-12-10 22:53:43 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC06_PASS_20261210_225346.png
+2026-12-10 22:53:49 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:51 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC34_PASS_20261210_225351.png
+2026-12-10 22:53:54 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:53:57 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC35_PASS_20261210_225357.png
+2026-12-10 22:54:00 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC11_PASS_20261210_225405.png
+2026-12-10 22:54:07 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:11 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC12_PASS_20261210_225411.png
+2026-12-10 22:54:14 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC13_PASS_20261210_225418.png
+2026-12-10 22:54:20 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:23 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC14_PASS_20261210_225423.png
+2026-12-10 22:54:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:31 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC15_PASS_20261210_225430.png
+2026-12-10 22:54:33 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC20_PASS_20261210_225436.png
+2026-12-10 22:54:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:43 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC21_PASS_20261210_225443.png
+2026-12-10 22:54:47 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:51 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC22_PASS_20261210_225450.png
+2026-12-10 22:54:53 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:54:57 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC23_PASS_20261210_225457.png
+2026-12-10 22:55:00 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC24_PASS_20261210_225505.png
+2026-12-10 22:55:07 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:12 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC25_PASS_20261210_225512.png
+2026-12-10 22:55:14 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC37_PASS_20261210_225518.png
+2026-12-10 22:55:21 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:24 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC26_PASS_20261210_225524.png
+2026-12-10 22:55:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:31 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC27_FAIL_20261210_225530.png
+2026-12-10 22:55:33 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:37 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC28_PASS_20261210_225537.png
+2026-12-10 22:55:40 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:43 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC16_PASS_20261210_225543.png
+2026-12-10 22:55:46 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:50 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC17_PASS_20261210_225550.png
+2026-12-10 22:55:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:55:56 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC18_PASS_20261210_225556.png
+2026-12-10 22:55:59 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:02 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC19_PASS_20261210_225602.png
+2026-12-10 22:56:05 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:08 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC29_PASS_20261210_225608.png
+2026-12-10 22:56:10 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:13 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC30_PASS_20261210_225613.png
+2026-12-10 22:56:16 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:20 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC07_PASS_20261210_225620.png
+2026-12-10 22:56:22 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:27 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC08_PASS_20261210_225627.png
+2026-12-10 22:56:29 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:34 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC09_PASS_20261210_225633.png
+2026-12-10 22:56:36 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:41 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC10_PASS_20261210_225640.png
+2026-12-10 22:56:43 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:56:50 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC36_PASS_20261210_225650.png
+2026-12-10 22:57:36 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:57:40 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC31_PASS_20261210_225739.png
+2026-12-10 22:57:43 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:57:47 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC32_PASS_20261210_225747.png
+2026-12-10 22:57:51 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:57:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC33_PASS_20261210_225755.png
+2026-12-10 22:57:57 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:57:59 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC01_PASS_20261210_225759.png
+2026-12-10 22:58:02 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:05 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC02_PASS_20261210_225805.png
+2026-12-10 22:58:09 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:12 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC03_PASS_20261210_225812.png
+2026-12-10 22:58:14 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:18 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC04_PASS_20261210_225818.png
+2026-12-10 22:58:20 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:23 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC05_PASS_20261210_225823.png
+2026-12-10 22:58:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:30 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC06_PASS_20261210_225830.png
+2026-12-10 22:58:32 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:35 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC34_PASS_20261210_225835.png
+2026-12-10 22:58:38 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:41 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC35_PASS_20261210_225841.png
+2026-12-10 22:58:44 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:48 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC11_PASS_20261210_225848.png
+2026-12-10 22:58:51 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:58:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC12_PASS_20261210_225854.png
+2026-12-10 22:58:57 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:01 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC13_PASS_20261210_225901.png
+2026-12-10 22:59:03 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:07 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC14_PASS_20261210_225907.png
+2026-12-10 22:59:10 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:16 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC15_PASS_20261210_225916.png
+2026-12-10 22:59:18 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:22 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC20_PASS_20261210_225921.png
+2026-12-10 22:59:24 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:28 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC21_PASS_20261210_225928.png
+2026-12-10 22:59:31 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC22_PASS_20261210_225935.png
+2026-12-10 22:59:40 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:45 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC23_PASS_20261210_225945.png
+2026-12-10 22:59:47 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:52 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC24_PASS_20261210_225952.png
+2026-12-10 22:59:55 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 22:59:59 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC25_PASS_20261210_225959.png
+2026-12-10 23:00:02 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:08 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC37_PASS_20261210_230008.png
+2026-12-10 23:00:12 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:15 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC26_PASS_20261210_230015.png
+2026-12-10 23:00:19 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:23 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC27_PASS_20261210_230023.png
+2026-12-10 23:00:26 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:29 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC28_PASS_20261210_230029.png
+2026-12-10 23:00:32 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:36 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC16_PASS_20261210_230036.png
+2026-12-10 23:00:39 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:43 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC17_PASS_20261210_230043.png
+2026-12-10 23:00:45 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:49 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC18_PASS_20261210_230049.png
+2026-12-10 23:00:52 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:00:55 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC19_PASS_20261210_230055.png
+2026-12-10 23:00:58 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:01 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC29_PASS_20261210_230101.png
+2026-12-10 23:01:04 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:07 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC30_PASS_20261210_230107.png
+2026-12-10 23:01:11 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:16 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC07_PASS_20261210_230115.png
+2026-12-10 23:01:21 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:25 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC08_PASS_20261210_230125.png
+2026-12-10 23:01:28 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:33 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC09_PASS_20261210_230132.png
+2026-12-10 23:01:35 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:40 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC10_PASS_20261210_230140.png
+2026-12-10 23:01:42 | INFO     | utilities.driver_factory | Launching Chrome WebDriver (headless=False)
+2026-12-10 23:01:50 | INFO     | utilities.screenshot | Saved screenshot: C:\Stem\ProConnect_Mini_Project\selenium_testing\reports\screenshots\TC36_PASS_20261210_230149.png

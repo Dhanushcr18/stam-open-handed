@@ -1,0 +1,6 @@
+test_id,search_keyword,target_user_name,receiver_email,receiver_password,expected_result
+TC16,Priya,Priya Nair,,,Priya Nair
+TC17,,Sneha Kulkarni,sneha@proconnect.local,Test@1234,Pending Request
+TC18,,Rohan Verma,rohan@proconnect.local,Test@1234,Connected
+TC19,,Rohan Verma,rohan@proconnect.local,Test@1234,Connected
+TC30,,Sneha Kulkarni,sneha@proconnect.local,Test@1234,sent you a connection request

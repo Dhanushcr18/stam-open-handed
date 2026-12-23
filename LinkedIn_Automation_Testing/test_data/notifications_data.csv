@@ -1,0 +1,2 @@
+test_id,notifications_url,expected_page,expected_element
+TC11,https://www.linkedin.com/notifications/,Notifications,Notification list or empty state

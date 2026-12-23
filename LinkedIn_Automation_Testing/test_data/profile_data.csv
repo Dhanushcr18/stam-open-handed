@@ -1,0 +1,6 @@
+test_id,profile_url,expected_section,expected_visibility
+TC05,https://www.linkedin.com/in/,Profile Header,visible
+TC06,https://www.linkedin.com/in/,About,visible
+TC06_SEC2,https://www.linkedin.com/in/,Experience,visible
+TC06_SEC3,https://www.linkedin.com/in/,Education,visible
+TC06_EDIT,https://www.linkedin.com/in/,Edit Profile Option,visible

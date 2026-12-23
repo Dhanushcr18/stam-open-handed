@@ -1,0 +1,6 @@
+test_id,app_url,new_headline,new_skill,other_user_id,expected_result
+TC07,http://127.0.0.1:5173,,,1,Aarav Sharma
+TC08,http://127.0.0.1:5173,Lead Python & Selenium Architect,,1,Lead Python & Selenium Architect
+TC09,http://127.0.0.1:5173,,Pytest,1,Pytest
+TC10,http://127.0.0.1:5173,Lead Python & Selenium Architect,Pytest,1,Profile updated
+TC36,http://127.0.0.1:5173,,,3,Edit Profile button hidden for other user

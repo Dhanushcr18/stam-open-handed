@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets / overrides
+.env
+*.local.csv
+
+# Generated reports & logs (keep directory structure)
+reports/screenshots/*.png
+reports/execution_log.txt
+reports/test_report.html
+reports/dashboard.html
+reports/results.json

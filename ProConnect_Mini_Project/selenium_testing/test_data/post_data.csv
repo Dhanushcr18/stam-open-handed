@@ -1,0 +1,6 @@
+test_id,post_content,comment_text,expected_result
+TC11,Automated post created by Selenium WebDriver on ProConnect!,,Post appears in feed
+TC12,Automated post created by Selenium WebDriver on ProConnect!,,Post content visible
+TC13,Automated post created by Selenium WebDriver on ProConnect!,,Like (1)
+TC14,Automated post created by Selenium WebDriver on ProConnect!,Great automated test post!,Great automated test post!
+TC15,Post to be deleted by Selenium test,,Post removed from feed

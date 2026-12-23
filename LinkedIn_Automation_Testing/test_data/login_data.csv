@@ -1,0 +1,6 @@
+test_id,website_url,login_url,username,password,expected_login_state,expected_message
+TC01,https://www.linkedin.com/,https://www.linkedin.com/login,,,public_home,LinkedIn
+TC02,https://www.linkedin.com/,https://www.linkedin.com/login,,,login_page,Sign in
+TC03,https://www.linkedin.com/,https://www.linkedin.com/login,invalid_user@example.com,InvalidPass@12345,invalid_login,Wrong email or password
+TC04,https://www.linkedin.com/,https://www.linkedin.com/login,YOUR_AUTHORIZED_EMAIL,YOUR_AUTHORIZED_PASSWORD,authenticated,Feed
+TC12,https://www.linkedin.com/,https://www.linkedin.com/login,YOUR_AUTHORIZED_EMAIL,YOUR_AUTHORIZED_PASSWORD,logged_out,Sign in
